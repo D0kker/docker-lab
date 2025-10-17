@@ -1,0 +1,9 @@
+services:
+
+  adminer:
+    image: adminer
+    restart: always
+    ports:
+      - 8091:8080
+    network_mode:
+        bridge
